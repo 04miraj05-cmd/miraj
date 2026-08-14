@@ -1,202 +1,119 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inaya</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inaya</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      background: #f5f7fb;
-      color: #222;
-    }
-
-    header {
-      background: #2563eb;
-      color: white;
-      padding: 25px 20px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 34px;
-      margin-bottom: 8px;
-    }
-
-    header p {
-      font-size: 16px;
-    }
-
-    .container {
-      max-width: 700px;
-      margin: 25px auto;
-      padding: 0 15px;
-    }
-
-    .card {
-      background: white;
-      border-radius: 15px;
-      padding: 20px;
-      margin-bottom: 18px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    }
-
-    .card h2 {
-      color: #2563eb;
-      margin-bottom: 12px;
-    }
-
-    input, select, button {
-      width: 100%;
-      padding: 13px;
-      margin-top: 10px;
-      border-radius: 8px;
-      border: 1px solid #ddd;
-      font-size: 16px;
-    }
-
-    button {
-      background: #2563eb;
-      color: white;
-      border: none;
-      cursor: pointer;
-      font-weight: bold;
-    }
-
-    button:hover {
-      background: #1d4ed8;
-    }
-
-    .result {
-      margin-top: 15px;
-      padding: 15px;
-      background: #eff6ff;
-      border-radius: 10px;
-      display: none;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #777;
-    }
-  </style>
+<style>
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f5f7fa;
+  color:#222;
+}
+header{
+  background:#087f5b;
+  color:white;
+  text-align:center;
+  padding:35px 15px;
+}
+header h1{font-size:42px;margin:0 0 8px}
+nav{
+  background:white;
+  text-align:center;
+  padding:15px;
+}
+nav a{
+  color:#087f5b;
+  text-decoration:none;
+  margin:10px;
+  font-weight:bold;
+}
+section{
+  max-width:850px;
+  margin:25px auto;
+  padding:30px 20px;
+  background:white;
+  border-radius:15px;
+  box-shadow:0 2px 10px #ddd;
+}
+h2{color:#087f5b}
+.card{
+  background:#eef8f4;
+  padding:20px;
+  margin:12px 0;
+  border-radius:12px;
+}
+footer{
+  background:#087f5b;
+  color:white;
+  text-align:center;
+  padding:25px;
+  margin-top:40px;
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1>Inaya</h1>
-    <p>সহজ জীবন ও হিসাবের স্মার্ট অ্যাপ</p>
-  </header>
+<header>
+<h1>Inaya</h1>
+<p>Simple, Smart & Useful Digital Platform</p>
+</header>
 
-  <div class="container">
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="#contact">Contact</a>
+</nav>
 
-    <div class="card">
-      <h2>💰 দৈনিক হিসাব</h2>
+<section id="home">
+<h2>Welcome to Inaya</h2>
+<p>
+Inaya একটি সুন্দর ও সহজ ডিজিটাল প্ল্যাটফর্ম।
+মানুষের প্রয়োজনীয় বিভিন্ন সুবিধা এক জায়গায় নিয়ে আসাই আমাদের লক্ষ্য।
+</p>
+</section>
 
-      <input type="number" id="income" placeholder="আজকের আয় লিখুন">
+<section id="about">
+<h2>About Inaya</h2>
+<p>
+Inaya একটি নতুন ডিজিটাল উদ্যোগ। ভবিষ্যতে এখানে
+আরও অনেক প্রয়োজনীয় ফিচার ও সেবা যুক্ত করা হবে।
+</p>
+</section>
 
-      <input type="number" id="expense" placeholder="আজকের খরচ লিখুন">
+<section id="features">
+<h2>Features</h2>
 
-      <button onclick="calculate()">হিসাব দেখুন</button>
+<div class="card">
+<h3>সহজ ব্যবহার</h3>
+<p>সবাই যেন সহজে ব্যবহার করতে পারে।</p>
+</div>
 
-      <div class="result" id="result"></div>
-    </div>
+<div class="card">
+<h3>নিরাপদ</h3>
+<p>ব্যবহারকারীর সুবিধা ও নিরাপত্তাকে গুরুত্ব দেওয়া হবে।</p>
+</div>
 
-    <div class="card">
-      <h2>📝 নোট</h2>
+<div class="card">
+<h3>নতুন সেবা</h3>
+<p>ভবিষ্যতে আরও অনেক ফিচার যুক্ত করা হবে।</p>
+</div>
 
-      <input type="text" id="note" placeholder="আপনার নোট লিখুন">
+</section>
 
-      <button onclick="saveNote()">নোট সংরক্ষণ করুন</button>
+<section id="contact">
+<h2>Contact Inaya</h2>
+<p>📞 Contact Number: আপনার নম্বর</p>
+<p>📧 Email: আপনার Email</p>
+</section>
 
-      <div class="result" id="noteResult"></div>
-    </div>
-
-    <div class="card">
-      <h2>📊 Inaya সম্পর্কে</h2>
-      <p>
-        Inaya একটি সহজ ও ব্যবহারবান্ধব অ্যাপ।
-        এখানে দৈনিক আয়-ব্যয়ের হিসাব এবং প্রয়োজনীয় নোট রাখা যাবে।
-      </p>
-    </div>
-
-  </div>
-
-  <footer>
-    © 2026 Inaya — All Rights Reserved
-  </footer>
-
-  <script>
-
-    function calculate() {
-
-      let income = Number(document.getElementById("income").value);
-      let expense = Number(document.getElementById("expense").value);
-
-      let balance = income - expense;
-
-      let result = document.getElementById("result");
-
-      result.style.display = "block";
-
-      if (balance >= 0) {
-        result.innerHTML =
-          "আজকের আয়: ৳" + income +
-          "<br>আজকের খরচ: ৳" + expense +
-          "<br><br><b>অবশিষ্ট: ৳" + balance + "</b>";
-      } else {
-        result.innerHTML =
-          "আজকের আয়: ৳" + income +
-          "<br>আজকের খরচ: ৳" + expense +
-          "<br><br><b>ঘাটতি: ৳" + Math.abs(balance) + "</b>";
-      }
-    }
-
-    function saveNote() {
-
-      let note = document.getElementById("note").value;
-      let result = document.getElementById("noteResult");
-
-      if (note.trim() === "") {
-        result.style.display = "block";
-        result.innerHTML = "দয়া করে একটি নোট লিখুন।";
-        return;
-      }
-
-      localStorage.setItem("inayaNote", note);
-
-      result.style.display = "block";
-      result.innerHTML = "✅ আপনার নোট সংরক্ষণ হয়েছে।";
-    }
-
-    window.onload = function() {
-
-      let savedNote = localStorage.getItem("inayaNote");
-
-      if (savedNote) {
-        document.getElementById("note").value = savedNote;
-      }
-
-    };
-
-  </script>
+<footer>
+<p>© 2026 Inaya. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
-অবশ্যই ❤️ এখন নিচের পুরো কোডটা কপি করে GitHub-এর Enter file contents here জায়গায় পেস্ট করো।
-HTML
-এখন তোমার কাজ শুধু ৩টা 👇
-১. উপরের সব কোড কপি করো।
-২. GitHub-এর বড় সাদা জায়গায় পেস্ট করো।
-৩. তারপর Commit changes… চাপো।
-Name your file…-এ index.html থাকবে। এটা ঠিক রেখো।
-তারপর আমাকে Commit করার পরের স্ক্রিনের ছবি পাঠাও। আমি পরের ধাপ—যাতে যেকোনো মোবাইল/কম্পিউটার থেকে Inaya ওয়েবসাইট খুলতে পারে (ফ্রি GitHub Pages)—ধাপে ধাপে দেখাব। ❤️
